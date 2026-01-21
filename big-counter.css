@@ -1,0 +1,71 @@
+
+
+.pace {
+-webkit-pointer-events: none; pointer-events: all; -webkit-user-select: none; -moz-user-select: none; user-select: none; box-sizing: border-box;
+}
+
+.pace.pace-inactive .pace-progress {
+display: none;
+        box-sizing: border-box;
+}
+
+.pace .pace-progress {
+	position: absolute;
+
+	z-index: 2000;
+        display: flex;
+    flex-direction: column;
+      align-items: center;
+  justify-content: center;
+	height: 100%;
+	width: 100%;
+    background: #1b1fad;
+    box-sizing: border-box;
+
+    
+
+
+	-webkit-transform: translate3d(0, 0, 0) !important;
+	-ms-transform: translate3d(0, 0, 0) !important;
+	transform: translate3d(0, 0, 0) !important;
+}
+
+.pace-progress:after {
+
+
+
+	content: attr(data-progress-text);
+	font-family: 'pixel';
+	font-weight: 100;
+	font-size: 5rem;
+letter-spacing: 2rem;
+	text-align: right;
+	color: white;
+    padding-top: 5%;
+
+}
+
+
+.red_square{
+    
+
+    height: auto;
+    width: 60vw;
+    background: red;
+   
+}
+
+.loader_img{
+     display: block;
+}
+
+
+@media (max-width:600px){
+.pace-progress:after {
+
+	font-size: 3rem;
+letter-spacing: 2rem;
+
+
+}}
+
